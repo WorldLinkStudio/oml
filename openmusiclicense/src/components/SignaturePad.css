@@ -1,0 +1,38 @@
+.signature-pad-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.signature-pad {
+  border: 2px solid #000;
+  border-radius: 4px;
+  cursor: crosshair;
+  background: white;
+  touch-action: none;
+}
+
+.signature-pad-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.signature-clear-btn {
+  padding: 0.5rem 1rem;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background-color 0.2s;
+}
+
+.signature-clear-btn:hover {
+  background: #dc2626;
+}
+
+.signature-clear-btn:active {
+  background: #b91c1c;
+}
+

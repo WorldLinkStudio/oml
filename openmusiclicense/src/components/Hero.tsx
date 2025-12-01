@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { Button } from './ui/Button';
 
 export const Hero: React.FC = () => {
@@ -27,6 +28,11 @@ export const Hero: React.FC = () => {
           }}>
             Learn More
           </Button>
+          <Link to="/simplified-agreement" style={{ textDecoration: 'none' }}>
+            <Button variant="outline" size="large">
+              Simplified Agreement Form
+            </Button>
+          </Link>
         </div>
       </div>
     </section>

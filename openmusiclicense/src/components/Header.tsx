@@ -83,6 +83,14 @@ export const Header: React.FC = () => {
               </Link>
             </li>
             <li>
+              <Link 
+                to="/simplified-agreement"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Simplified Agreement
+              </Link>
+            </li>
+            <li>
               <a 
                 href="https://github.com/WorldLinkStudio/oml" 
                 target="_blank" 

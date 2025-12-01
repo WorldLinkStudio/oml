@@ -6,6 +6,7 @@ import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
 import { HomePage } from "./pages/HomePage";
 import { ExecutionAgreementPage } from "./pages/ExecutionAgreementPage";
+import { SimplifiedAgreementPage } from "./pages/SimplifiedAgreementPage";
 import { LicenseDisplayPage } from "./pages/LicenseDisplayPage";
 import { TermsOfUsePage } from "./pages/TermsOfUsePage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
@@ -24,6 +25,10 @@ function App() {
                 <Route
                   path="/execution-agreement"
                   element={<ExecutionAgreementPage />}
+                />
+                <Route
+                  path="/simplified-agreement"
+                  element={<SimplifiedAgreementPage />}
                 />
                 <Route
                   path="/licenses/:licenseType"
